@@ -13,3 +13,22 @@ Welcome to the hadoop wiki!
 - hadoop fs -cat /user/hdfs/testing.txt
 
 **Session 2**
+- [root@sandbox ~]# find / -name "*examples*.jar" [list all files that have examples in name and extension as .jar]
+- jar tvf /usr/hdp/2.6.0.3-8/hadoop-mapreduce/hadoop-mapreduce-examples.jar [list all classes within the jar file]
+- jar tvf /usr/hdp/2.6.0.3-8/hadoop-mapreduce/hadoop-mapreduce-examples.jar|grep -i wordcount [list all classes within the jar file that have wordcount in the name]
+- hadoop jar /usr/hdp/2.6.0.3-8/hadoop-mapreduce/hadoop-mapreduce-examples.jar wordcount /user/hdfs/testing.txt /user/hdfs/output [running an executable jar]
+- hadoop fs -ls /user/hdfs/output
+- hadoop fs -cat /user/hdfs/output/part-r-00000
+
+**Hive**
+- create table testing_again (t int);
+- [root@sandbox ~]# hive [run hive]
+- hive> show databases;[list all the hive databases]
+- hive> use foodmart; [switch database to foodmart]
+- hive> use xademo;
+- hive> show tables; [show all the tables in the database]
+- hive> select count(*) from customer_details;
+
+
+
+
