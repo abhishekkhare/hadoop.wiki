@@ -31,4 +31,9 @@ Welcome to the hadoop wiki!
 
 
 
+**File transfer**
+- scp -P2222 deckofcards.txt root@127.0.0.1:/root
+
+**Running Code on Cluster**
+- hadoop jar hadoop-0.0.1-SNAPSHOT.jar com/edu/abhi/hadoop/itversity/RecordCountCustomMapper2 /user/root/input/largedeck.txt /user/root/outputdeckRecordCount
 
