@@ -5,6 +5,7 @@ Welcome to the hadoop wiki!
 
 **Session 1**
 - ssh root@127.0.0.1 -p 2222
+- Password - I@11
 - sudo su - hdfs
 - hadoop fs -mkdir /user/hdfs
 - hadoop fs -ls /user/hdfs
