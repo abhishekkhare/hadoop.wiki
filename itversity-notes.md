@@ -44,7 +44,10 @@ Welcome to the hadoop wiki!
 1. Common - <i>org.apache.hadoop.fs</i> [An abstract file system API, it has implementation for hdfs related stuff].Package <i>org.apache.hadoop.fs</i> is for everything releated to HDFS file system and other 3rd party file systems. Package <i>org.apache.hadoop.io</i> is for api's that are used to write and read data from HDFS. It also has api's that are used to transfer data from one task to another. Package <i>org.apache.hadoop.util</i> is for configurations and tools.
 2. MapReduce - Package <i>org.apache.hadoop.mapred</i> - Old MapReduce API now deprecated. Package <i>org.apache.hadoop.mapreduce</i> is the new API and is used to develop Map Reduce applications
 3. Yarn - Is for Advance usage for application optimization.
-
 - The Hadoop API has <i>org.apache.hadoop</i> as the base package. 
 -  <u>Hadoop fs</u> - is mainly to manage hadoop file system.
- 
+
+- **Map Reduce Process**
+1. Mappers work on the Input
+2. Shuffle & Sort Process -  Partitioning, Grouping and Sorting.
+3. Reducer work on the Shuffle and Sorted Result.
