@@ -69,15 +69,6 @@ Welcome to the hadoop wiki!
 - yarn application -kill <applicaton id>
 - yarn application -status <applicaton id> [status of the application, note it uses application id and not job id]
 
-### Notes
-- The Hadoop API is divided into 3 parts :
-1. Common - <i>org.apache.hadoop.fs</i> [An abstract file system API, it has implementation for hdfs related stuff].Package <i>org.apache.hadoop.fs</i> is for everything releated to HDFS file system and other 3rd party file systems. Package <i>org.apache.hadoop.io</i> is for api's that are used to write and read data from HDFS. It also has api's that are used to transfer data from one task to another. Package <i>org.apache.hadoop.util</i> is for configurations and tools.
-2. MapReduce - Package <i>org.apache.hadoop.mapred</i> - Old MapReduce API now deprecated. Package <i>org.apache.hadoop.mapreduce</i> is the new API and is used to develop Map Reduce applications
-3. Yarn - Is for Advance usage for application optimization.
-
-- The Hadoop API has <i>org.apache.hadoop</i> as the base package. 
--  <u>Hadoop fs</u> - is mainly to manage hadoop file system.
-
 - **Map Reduce Process**
 1. Mappers work on the Input
 2. Shuffle & Sort Process -  Partitioning, Grouping and Sorting.
@@ -86,3 +77,17 @@ Welcome to the hadoop wiki!
 **Cluster Information**
 - http://sandbox.hortonworks.com:8088/cluster
 - Update the /etc/hosts file with {127.0.0.1       sandbox.hortonworks.com}
+
+**Combiner** - ??
+
+
+
+
+### Notes
+- The Hadoop API is divided into 3 parts :
+1. Common - <i>org.apache.hadoop.fs</i> [An abstract file system API, it has implementation for hdfs related stuff].Package <i>org.apache.hadoop.fs</i> is for everything releated to HDFS file system and other 3rd party file systems. Package <i>org.apache.hadoop.io</i> is for api's that are used to write and read data from HDFS. It also has api's that are used to transfer data from one task to another. Package <i>org.apache.hadoop.util</i> is for configurations and tools.
+2. MapReduce - Package <i>org.apache.hadoop.mapred</i> - Old MapReduce API now deprecated. Package <i>org.apache.hadoop.mapreduce</i> is the new API and is used to develop Map Reduce applications
+3. Yarn - Is for Advance usage for application optimization.
+
+- The Hadoop API has <i>org.apache.hadoop</i> as the base package. 
+-  <u>Hadoop fs</u> - is mainly to manage hadoop file system.
