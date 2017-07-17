@@ -78,7 +78,12 @@ Welcome to the hadoop wiki!
 - http://sandbox.hortonworks.com:8088/cluster
 - Update the /etc/hosts file with {127.0.0.1       sandbox.hortonworks.com}
 
-**Combiner** - ??
+**Combiner**
+
+- hadoop jar hadoop-0.0.1-SNAPSHOT.jar com/edu/abhi/hadoop/itversity/CardCountBySuit /user/root/input/largedeck.txt /user/root/outputCardCountNoCombiner
+- hadoop jar hadoop-0.0.1-SNAPSHOT.jar com/edu/abhi/hadoop/itversity/CardCountBySuit **-Dmapreduce.job.combine.class=org.apache.hadoop.mapreduce.lib.reduce.LongSumReducer** /user/root/input/largedeck.txt /user/root/outputCardCountCombiner
+
+
 
 
 
