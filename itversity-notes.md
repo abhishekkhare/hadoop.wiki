@@ -83,6 +83,11 @@ Welcome to the hadoop wiki!
 - hadoop jar hadoop-0.0.1-SNAPSHOT.jar com/edu/abhi/hadoop/itversity/CardCountBySuit /user/root/input/largedeck.txt /user/root/outputCardCountNoCombiner
 - hadoop jar hadoop-0.0.1-SNAPSHOT.jar com/edu/abhi/hadoop/itversity/CardCountBySuit **-Dmapreduce.job.combine.class=org.apache.hadoop.mapreduce.lib.reduce.LongSumReducer** /user/root/input/largedeck.txt /user/root/outputCardCountCombiner
 
+**Partitioner**
+
+
+**Filter**
+- hadoop jar hadoop-0.0.1-SNAPSHOT.jar com.edu.abhi.hadoop.itversity.nyse.avgstockvolpermonth.AvgStockVolumePerMonthDriverV2 -Dfilter.by.stockticker=BAC,APL /user/root/input/NYSE/ /user/root/input/NYSE/output
 
 
 
